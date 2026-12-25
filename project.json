@@ -1,0 +1,52 @@
+{
+  "id": "vocab-coach",
+  "type": "platform",
+  "title": {
+    "fr": "vocab-coach",
+    "en": "vocab-coach"
+  },
+  "summary": {
+    "fr": "Application locale pour employer réellement le vocabulaire anglais appris.",
+    "en": "Local app to actually use the English vocabulary you learn."
+  },
+  "description": {
+    "fr": [
+      "Comment passer des mots anglais qu'on reconnaît aux mots qu'on emploie ? L'application, gratuite et locale, est destinée aux apprenants francophones, qui y ajoutent les mots rencontrés dans leurs lectures et leurs cours.",
+      "Elle construit une fiche d'usage, programme des révisions espacées, fait produire des phrases et garde la trace des erreurs récurrentes."
+    ],
+    "en": [
+      "How can one move from English words one recognises to words one actually uses? This free local app is for French-speaking learners, who add the words they meet in their reading and classes.",
+      "It builds a usage sheet, schedules spaced reviews, makes the learner produce sentences and keeps track of recurring errors."
+    ]
+  },
+  "methods": [
+    "Spaced repetition"
+  ],
+  "tools": [
+    "Python",
+    "JavaScript"
+  ],
+  "date": "2026",
+  "authors": [
+    "YOUMBI BILLONG Joël"
+  ],
+  "role": {
+    "fr": "Auteur.",
+    "en": "Author."
+  },
+  "languages": {
+    "report": [],
+    "app": [
+      "fr",
+      "en"
+    ]
+  },
+  "links": {
+    "repo": "https://github.com/youms77/vocab-coach",
+    "demo": null,
+    "report_fr": null,
+    "report_en": null
+  },
+  "cover": null,
+  "status": "finished"
+}

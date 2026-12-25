@@ -1,3 +1,5 @@
+[Version française](README.fr.md)
+
 # vocab-coach
 
 **Turn the words you care about into words you actually use.**
