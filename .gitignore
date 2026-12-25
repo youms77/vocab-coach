@@ -47,3 +47,6 @@ desktop.ini
 
 # --- Claude Code worktrees ---
 .claude/worktrees/
+# Fichiers de travail locaux
+.claude/
+CLAUDE.md
