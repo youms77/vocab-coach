@@ -6,40 +6,40 @@
     "en": "vocab-coach"
   },
   "summary": {
-    "fr": "Application locale pour employer réellement le vocabulaire anglais appris.",
+    "fr": "Application d'apprentissage du vocabulaire anglais pour francophones, fondée sur la répétition espacée.",
     "en": "Local app to actually use the English vocabulary you learn."
   },
   "description": {
     "fr": [
-      "Comment passer des mots anglais qu'on reconnaît aux mots qu'on emploie ? L'application, gratuite et locale, est destinée aux apprenants francophones, qui y ajoutent les mots rencontrés dans leurs lectures et leurs cours.",
-      "Elle construit une fiche d'usage, programme des révisions espacées, fait produire des phrases et garde la trace des erreurs récurrentes."
+      "vocab-coach aide les apprenants francophones à employer le vocabulaire anglais rencontré dans leurs lectures, leurs cours ou leur vie quotidienne. L'application est gratuite et s'exécute en local.",
+      "Pour chaque terme, elle produit une fiche d'usage, programme les révisions selon l'algorithme FSRS et propose des exercices de production écrite et orale. Les erreurs récurrentes sont enregistrées et alimentent des exercices ciblés."
     ],
     "en": [
       "How can one move from English words one recognises to words one actually uses? This free local app is for French-speaking learners, who add the words they meet in their reading and classes.",
       "It builds a usage sheet, schedules spaced reviews, makes the learner produce sentences and keeps track of recurring errors."
     ]
   },
-  "methods": [
-    "Spaced repetition"
-  ],
-  "tools": [
-    "Python",
-    "JavaScript"
-  ],
+  "features": {
+    "fr": [
+      "Importation de listes de mots",
+      "Fiches d'usage : sens, collocations, exemples, erreurs fréquentes des francophones",
+      "Révisions espacées",
+      "Rédaction et expression orale corrigées",
+      "Journal des erreurs",
+      "Statistiques de progression"
+    ]
+  },
+  "methods": ["Spaced repetition"],
+  "tools": ["Python", "JavaScript"],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Auteur.",
     "en": "Author."
   },
   "languages": {
     "report": [],
-    "app": [
-      "fr",
-      "en"
-    ]
+    "app": ["fr", "en"]
   },
   "links": {
     "repo": "https://github.com/youms77/vocab-coach",
